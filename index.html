@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIKAWA - Sinau Angka Jawa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Audio Background -->
+    <audio id="backsound" src="asset/audio/KUSUMA WIJAYA  PAWESTRI   KARAOKE PIANO AKUSTIK NADA CEWE RENDAH ( FEMALE LOW KEY ).mp3" autoplay loop style="display:none;"></audio>
+    
+    <!-- Volume Control -->
+    <div id="volume-control">
+        <span id="volume-icon">🔊</span>
+        <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="1">
+    </div>
+
+    <!-- Kaca Pembuka -->
+    <div id="pembuka" class="screen active">
+        <div class="container">
+            <div class="welcome-animation">
+                <div class="jawa-characters">
+                    <span class="jawa-char">ꦱꦶ</span>
+                    <span class="jawa-char">ꦏ</span>
+                    <span class="jawa-char">ꦮ</span>
+                </div>
+                <h1>SIKAWA</h1>
+                <h2>Sinau Angka Jawa</h2>
+                <p class="subtitle">Media Pasinaon Aksara Jawa Kangge Siswa SMP</p>
+                <div class="creator-info">
+                    <p>Dening: Duwi Ariyanti</p>
+                    <p>NIM: 24020230044</p>
+                </div>
+                <button id="wiwit-btn" class="btn-primary">Wiwit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Menu Utama -->
+    <div id="menu-utama" class="screen">
+        <div class="container">
+            <header>
+                <h1>Sugeng Rawuh</h1>
+                <p>Wonten Ing Media Pasinaon Aksara Angka Jawa</p>
+                <p class="target">Kangge Siswa SMP</p>
+            </header>
+            <div class="menu-grid">
+                <div class="menu-item" data-target="pandom">
+                    <div class="icon">ℹ️</div>
+                    <h3>Pandom</h3>
+                    <p>Wosipun pandom pasinaon lan gladhen</p>
+                </div>
+                <div class="menu-item" data-target="kompetensi">
+                    <div class="icon">📚</div>
+                    <h3>Kompetensi</h3>
+                    <p>Wosipun Capaian Pembelajaran lan Indikator</p>
+                </div>
+                <div class="menu-item" data-target="materi">
+                    <div class="icon">📖</div>
+                    <h3>Materi</h3>
+                    <p>Tegesipun, wujud, saha paugeran angka jawa</p>
+                </div>
+                <div class="menu-item" data-target="gladhen">
+                    <div class="icon">🎮</div>
+                    <h3>Gladhen</h3>
+                    <p>Gladhen gegayutan kalih angka jawa</p>
+                </div>
+                <div class="menu-item" data-target="profil">
+                    <div class="icon">👤</div>
+                    <h3>Profil</h3>
+                    <p>Profil pangripta saha pembimbing</p>
+                </div>
+                <div class="menu-item" data-target="kapustakaan">
+                    <div class="icon">📚</div>
+                    <h3>Kapustakaan</h3>
+                    <p>Sumber informasi gegayutan materi</p>
+                </div>
+            </div>
+            
+            <!-- Tombol Medal di bagian paling bawah -->
+            <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 2px solid #ff8fab;">
+                <button id="medal-btn" class="btn-secondary" style="padding: 12px 30px; font-size: 1.1rem;">
+                    🚪 Medal
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Kompetensi -->
+    <div id="kompetensi" class="screen">
+        <div class="container">
+            <header>
+                <h1>Kompetensi</h1>
+                <button class="back-btn">← Kembali</button>
+            </header>
+            
+            <div class="content">
+                <div class="card">
+                    <h2>Capaian Pembelajaran (CP)</h2>
+                    <p>Peserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan untuk berbagai tujuan dalam bentuk tulisan pada topik aksara Jawa yang memuat angka jawa.</p>
+                </div>
+                <div class="card">
+                    <h2>Indikator (Elemen = menulis)</h2>
+                    <p>1. Setelah pembelajaran peserta didik mampu mengidentifikasi wujud aksara angka jawa dengan tepat.</p>
+                    <p>2. Setelah pembelajaran peserta didik mampu menulis kalimat sederhana berhuruf latin ke dalam aksara jawa yang memuat angka jawa dengan tepat.</p>
+                    <p>3. Setelah pembelajaran peserta didik mampu transliterasi dari huruf latin ke aksara jawa dengan tepat.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Materi -->
+    <div id="materi" class="screen">
+        <div class="container">
+            <header>
+                <h1>Bab Materi: Angka Jawa</h1>
+                <button class="back-btn">← Kembali</button>
+            </header>
+            <div class="content">
+                <div class="card">
+                    <h2>Tegesipun Angka Jawa</h2>
+                    <p>Angka Jawa inggih menika perangan saking aksara jawa ingkang dipunginakaken minangka lambang numerik. Angka jawa menika dumadi saking angka 0 dumugi 9.</p>
+                </div>
+                
+                <div class="card">
+                    <h2>Wujud Angka Jawa</h2>
+                    <div class="angka-container">
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧐</span>
+                            <span class="angka-latin">0</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧑</span>
+                            <span class="angka-latin">1</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧒</span>
+                            <span class="angka-latin">2</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧓</span>
+                            <span class="angka-latin">3</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧔</span>
+                            <span class="angka-latin">4</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧕</span>
+                            <span class="angka-latin">5</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧖</span>
+                            <span class="angka-latin">6</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧗</span>
+                            <span class="angka-latin">7</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧘</span>
+                            <span class="angka-latin">8</span>
+                        </div>
+                        <div class="angka-item">
+                            <span class="angka-jawa">꧙</span>
+                            <span class="angka-latin">9</span>
+                        </div>
+                    </div>
+                    <p>Wonten saperangan angka jawa ingkang wujudipun sami kalian aksara jawa. Kangge mbedakaken panulisan, angka jawa kedah dipunapit pada pangkat (꧇) ancasipun supados boten damel bingung kaliyan aksara jawa ingkang wonten ing sakiwa tengenipun.</p>
+                </div>
+                
+                <div class="card">
+                    <h2>Penggunaan Angka Jawa & Tuladha</h2>
+                    <p>Nalika nyerat angka jawa kedah dipunwiwiti lan dipunpungkasi pada pangkat (꧇). Mula anggenipun nyerat angka jawa dipunapit dening pada pangkat (꧇). Ananging nalika nyerat angka wonten ing pungkasan ukara ngginakaken pada pangkat ing ngajeng kemawon.</p>
+                    
+                    <div class="example">
+                        <h3>Tuladha:</h3>
+                        <p>Adiku ringking 5 saking 30 siswa. =</p>
+                        <p class="jawa-text">ꦲꦢꦶꦏꦸꦫꦶꦁꦏꦶꦁ<strong>꧇꧕꧇</strong> ꦱꦏꦶꦁ<strong> ꧇꧓꧐꧇</strong> ꦱꦶꦱ꧀ꦮ꧉</p>
+                    </div>
+
+                    <div class="example">
+                        <h3>Ukuran panjang/ jarak:</h3>
+                        <p>9 meter dawane kabel kuwi.</p>
+                        <p class="jawa-text"><strong>꧇꧙꧇</strong>ꦤꦺꦠꦼꦂꦢꦮꦤꦺꦏꦧꦼꦭ꧀ꦑꦸꦮꦶ꧉</p>
+                    </div>
+
+                    <div class="example">
+                        <h3>Luas:</h3>
+                        <p>Omahku ambane 90 meter persegi.</p>
+                        <p class="jawa-text">ꦲꦺꦴꦩꦃꦏꦸꦲꦩ꧀ꦧꦤꦺ<strong>꧇꧙꧐꧇</strong>ꦩꦺꦠ ꦼꦂꦥꦼꦂꦱꦼꦒꦶ꧉</p>
+                    </div>
+
+                    <div class="example">
+                        <h3>Satuan Waktu:</h3>
+                        <p>Aku tangi jam 8.45 esuk.</p>
+                        <p class="jawa-text">ꦲꦏꦸꦠꦔꦶꦗꦩ꧀<strong>꧇꧘꧈꧔꧕꧇</strong>ꦲꦺꦱꦸꦏ꧀꧉</p>
+                    </div>
+
+                    <div class="example">
+                        <h3>Nilai uang:</h3>
+                        <p>Aku tuku buku sijine rega 2500.</p>
+                        <p class="jawa-text">ꦲꦸꦠꦸꦏꦸꦧꦸꦏꦸꦱꦶꦗꦶꦤꦺꦫꦼꦒ<strong>꧇꧒꧐꧐꧐꧉</strong></p>
+                    </div>
+
+                    <div class="example">
+                        <h3>Nomor jalan, rumah, kode pos:</h3>
+                        <p>Jalan Surabaya 6, Malang 65145, telepon 51334.</p>
+                        <p class="jawa-text">ꦗꦭꦤ꧀ꦱꦸꦫꦧꦪ<strong>꧇꧖꧇</strong>ꦩꦭꦁ<strong>꧇꧖꧕꧑꧔꧕꧇</strong>ꦠꦺꦭꦺꦥꦺꦴꦤ꧀<strong>꧇꧕꧑꧓꧓꧔꧉</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Pandom -->
+    <div id="pandom" class="screen">
+        <div class="container">
+            <header>
+                <h1>Pandom</h1>
+                <button class="back-btn">← Kembali</button>
+            </header>
+            
+            <div class="content">
+                <div class="card">
+                    <h2>Pandom Gladhen</h2>
+                    <p>Pedoman pasinaon:</p>
+                    <ol>
+                        <li>Siswa kedah sampun pahan materi.</li>
+                        <li>Level 1 = tarik aksara jawa supados ukaranipun trep.</li>
+                        <li>Level 2 = pilih aksara angka jawa supados ukaranipun jangkep.</li>
+                        <li>Level 3 = pilih jawaban ingkang trep saking 4 pilihan (pilihan ganda).</li>
+                        <li>Kuis = klik quiz samangke tumuju wonten ing google form.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Gladhen -->
+    <div id="gladhen" class="screen">
+        <div class="container">
+            <header>
+                <h1>Gladhen</h1>
+                <button class="back-btn">← Kembali</button>
+            </header>
+            
+            <div class="content">
+                <div class="level-selector">
+                    <h2>Pilih Level Gladhen</h2>
+                    <div class="level-cards">
+                        <div class="level-card" data-level="3">
+                            <h3>Level 1</h3>
+                            <p>merangkai</p>
+                            <button class="btn-primary">Miwit</button>
+                        </div>
+                        <div class="level-card" data-level="1">
+                            <h3>Level 2</h3>
+                            <p>menulis</p>
+                            <button class="btn-primary">Miwit</button>
+                        </div>
+                        <div class="level-card" data-level="2">
+                            <h3>Level 3</h3>
+                            <p>transliterasi</p>
+                            <button class="btn-primary">Miwit</button>
+                        </div>
+                        <div class="quiz-submenu card" style="text-align:center;">
+                            <h2>Quiz Online</h2>
+                            <p>Siswa tumuju gladhen wonten ing quiziz</p>
+                            <button class="btn-primary" id="quiz-btn">Buka Quiz</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Area -->
+                <div id="game-area" class="game-area">
+                    <!-- Game content will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Profil -->
+    <div id="profil" class="screen">
+        <div class="container">
+            <header>
+                <h1>Profil</h1>
+                <button class="back-btn">← Kembali</button>
+            </header>
+            
+            <div class="content">
+                <div class="profile-cards">
+                    <div class="profile-card">
+                        <div class="profile-image-container">
+                            <img src="asset/image/mahasiswa.jpg" alt="Foto Duwi Ariyanti" class="profile-photo">
+                            <div class="profile-frame"></div>
+                        </div>
+                        <h2>Profil Pangripta</h2>
+                        <div class="profile-info">
+                            <p><strong>Nama</strong>: Duwi Ariyanti</p>
+                            <p><strong>NIM</strong>: 24020230044</p>
+                            <p><strong>Kelas</strong>: PBD B 2024</p>
+                            <p><strong>Program Studi</strong>: Pendidikan Bahasa Jawa</p>
+                        </div>
+                    </div>                  
+                    <div class="profile-card">
+                        <div class="profile-image-container">
+                            <img src="asset/image/dosen.jpg" alt="Foto Dr Nurhidayati" class="profile-photo">
+                            <div class="profile-frame"></div>
+                        </div>
+                        <h2>Profil Pembimbing</h2>
+                        <div class="profile-info">
+                            <p><strong>Nama</strong>: Dr. Nurhidayati. S.Pd., M. Hum.</p>
+                            <p><strong>NIP</strong>: 197806102001122002</p>
+                            <p><strong>Alamat</strong>: Yapah, RT 6/2, Sukoharjo, Ngaglik, Sleman, Yogyakarta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Kapustakaan -->
+    <div id="kapustakaan" class="screen">
+        <div class="container">
+            <header>
+                <h1>Kapustakaan</h1>
+                <button class="back-btn">← Kembali</button>
+            </header>
+            
+            <div class="content">
+                <div class="card">
+                    <h2>Sumber Rujukan</h2>
+                    <div class="reference">
+                        <p><strong>Darussuprapta, D., Hardjawijana, H., dkk. (2002)</strong></p>
+                        <p>Pedoman Penulisan Aksara Jawa. Yogyakarta: Yayasan Pustaka Nusatama. 44-48.</p>
+                        <p>Link: <a href="https://id.scribd.com/document/340587917/Pedoman-Penulisan-Aksara-Jawa-KBJ-1996" target="_blank">https://id.scribd.com/document/340587917/Pedoman-Penulisan-Aksara-Jawa-KBJ-1996</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kaca Medal -->
+    <div id="medal" class="screen">
+        <div class="container">
+            <div class="exit-confirmation">
+                <h2>Badhe Medal?</h2>
+                <p>Menapa panjenengan badhe medal saking media pasinaon "SIKAWA Sinau Angka Jawa"?</p>
+                <div class="confirmation-buttons">
+                    <button id="confirm-exit" class="btn-primary">Inggih</button>
+                    <button id="cancel-exit" class="btn-secondary">Boten</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Thank You Message -->
+    <div id="thank-you" class="screen">
+        <div class="container">
+            <div class="thank-you-message">
+                <h2>Matur Nuwun</h2>
+                <p>Awit kawigatosanipun</p>
+                <button id="restart-btn" class="btn-primary">Wiwit Maneh</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
